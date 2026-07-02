@@ -1,0 +1,21 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local environment / IDE files
+.vscode/
+.idea/
+.agents/
+.gemini/
+
+# Media / Generated assets (keep project lightweight)
+assets/whoosh.wav
+screenshots/
+demo/
+models/
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
