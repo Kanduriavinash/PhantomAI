@@ -86,26 +86,51 @@ Ensure your hand is clearly visible to the webcam to trigger the modes:
 
 ## ⚙️ Installation & Running
 
-1.  **Clone the repository**:
-    ```bash
-    cd c:\TECH\S5\PROJECTS\INVISIBLE
-    ```
+### Prerequisites
 
-2.  **Install dependencies**:
-    ```bash
-    pip install -r requirements.txt
-    ```
+- Python 3.12 recommended
+- A working webcam
+- A desktop environment with camera access
 
-3.  **Run the application**:
-    ```bash
-    python app.py
-    ```
+### 1. Clone the repository
 
-4.  **How to test the effect**:
-    *   Start the application.
-    *   Step completely out of the camera view so the camera sees only the empty background.
-    *   Press **`B`** to capture the background. You'll hear a whoosh sound, and the HUD will update to say "BG Ref: CAPTURED".
-    *   Step back into the frame.
-    *   Perform a gesture (e.g., hold a **Thumb Up 👍**). Watch yourself fade smoothly into invisibility on the **left panel**, while remaining fully visible on the **right panel**!
-    *   Make a **Fist ✊** to freeze yourself in a pose, then step out of the pose to see your statue on the left panel!
-    *   Show a **Peace sign ✌** to reset and become visible again.
+```bash
+git clone https://github.com/Kanduriavinash/PhantomAI.git
+cd PhantomAI
+```
+
+### 2. Create a virtual environment and install dependencies
+
+**Windows (PowerShell):**
+
+```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+```
+
+**macOS / Linux:**
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+### 3. Run the application
+
+```bash
+python app.py
+```
+
+### 4. Calibrate the background and try the gestures
+
+1. Start the app and move out of the camera view so the camera sees only the empty background.
+2. Press **B** to capture the empty background.
+3. Step back into the frame and try the supported gestures:
+   - **Peace sign ✌** — normal visibility
+   - **Thumbs up 👍** — camouflage
+   - **Open palm 🖐** — ghost mode
+   - **Fist ✊** — freeze effect
+4. Press **S** to save a screenshot, **R** to start or stop recording, and **Q** or **Esc** to quit.
+
