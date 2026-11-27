@@ -86,7 +86,7 @@ Ensure your hand is clearly visible to the webcam to trigger the modes:
 
 ## ⚙️ Installation & Running
 
-1.  **Clone or navigate** to the project directory:
+1.  **Clone the repository**:
     ```bash
     cd c:\TECH\S5\PROJECTS\INVISIBLE
     ```
